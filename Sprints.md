@@ -1,10 +1,18 @@
 Esta página servirá para agrupar todas as documentações referentes as Sprints realizadas, contendo o planejamento, retrospectivas e outras informações.
 
-### Legenda:
-![Finalizado](https://i.imgur.com/3s25IA7.png)`Finalizado`  
-![Não finalizado](https://i.imgur.com/w17gvq5.png)`Não finalizado`
-Postergado&nbsp;&nbsp;
-Feature&nbsp;&nbsp;
-Bug
+### **Legenda:**  
+![Finalizado](https://i.imgur.com/3s25IA7.png)`Finalizado`&nbsp;&nbsp;
+![Não finalizado](https://i.imgur.com/w17gvq5.png)`Não finalizado`&nbsp;&nbsp;
+![Postergado](https://i.imgur.com/sW2iaX0.png)`Postergado`&nbsp;&nbsp;
+![Feature](https://i.imgur.com/1gSmz37.png)`Feature`&nbsp;&nbsp;
+![Bug](https://i.imgur.com/o6pllo8.png)`Bug`&nbsp;&nbsp;
 ***
+
+
 # Sprint 1 - 18/03 a 25/03
+
+**Scrum Master:** Kevin  Cassere
+
+## **Objetivos:**
+
+***
