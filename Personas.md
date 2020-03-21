@@ -103,3 +103,4 @@ nome: João Vitor
 
 * Gerenciar o processo de seleção
 * Visualizar possíveis candidatos
+* Agilidade
