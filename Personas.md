@@ -50,3 +50,14 @@ nome: Marcos
 * Forma de comunicação com as empresas  
 * Poder filtrar as possíveis empresas 
 * Praticidade (sem muito tempo)
+
+## Persona 3:
+
+nome: Marcos
+
+### Perfil
+
+* 26 anos  
+* Desenvolvedor  
+* Solteiro  
+* Experiente
