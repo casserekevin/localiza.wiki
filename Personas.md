@@ -97,11 +97,9 @@ nome: João Vitor
  
 * Responsável
 * Capacitado
-* Ativa
+* Muito ocupado
 
 ### Necessidades
 
-* Opções de candidatos
-* Forma de comunicação com os candidatos
-* Poder filtrar os conhecimentos dos profissionais
-* Praticidade (sem muito conhecimento tecnológico)
+* Gerenciar o processo de seleção
+* Visualizar possíveis candidatos
