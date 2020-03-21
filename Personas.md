@@ -53,11 +53,23 @@ nome: Marcos
 
 ## Persona 3:
 
-nome: Marcos
+nome: Francine
 
 ### Perfil
 
-* 26 anos  
-* Desenvolvedor  
-* Solteiro  
-* Experiente
+* 27 anos  
+* Recrutamento e seleção (RH)
+* Casada
+
+### Comportamento
+ 
+* Responsável
+* Capacitado  
+* Ativa
+
+### Necessidades
+
+* Opções de candidatos
+* Forma de comunicação com os candidatos
+* Poder filtrar os conhecimentos dos profissionais
+* Praticidade (sem muito conhecimento tecnológico)
