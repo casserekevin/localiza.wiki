@@ -51,6 +51,10 @@ nome: Marcos
 * Poder filtrar as possíveis empresas 
 * Praticidade (sem muito tempo)
 
+
+***
+
+
 ## Persona 3:
 
 nome: Francine
@@ -64,7 +68,35 @@ nome: Francine
 ### Comportamento
  
 * Responsável
-* Capacitado  
+* Capacitada
+* Ativa
+* Comunicativa
+
+### Necessidades
+
+* Opções de candidatos
+* Forma de comunicação com os candidatos
+* Poder filtrar os conhecimentos dos profissionais
+* Praticidade (sem muito conhecimento tecnológico)
+
+
+***
+
+## Persona 4:
+
+nome: João Vitor
+
+### Perfil
+
+* 34 anos  
+* Recrutamento e seleção (RH) 
+* Gestor
+* Casado
+
+### Comportamento
+ 
+* Responsável
+* Capacitado
 * Ativa
 
 ### Necessidades
