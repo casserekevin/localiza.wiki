@@ -1,5 +1,7 @@
 # **Jornadas do Usuário**
 
+**Ferramenta:** [Draw.io](https://app.diagrams.net/)
+
 ## Persona 1
 
 ![](https://i.imgur.com/BGaLj7m.png)
