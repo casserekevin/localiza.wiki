@@ -1,5 +1,7 @@
 # **Histórias de Usuário**
 
+## Persona 2
+
 Marcos - Procurar oportunidades
 
 Como um desenvolvedor
