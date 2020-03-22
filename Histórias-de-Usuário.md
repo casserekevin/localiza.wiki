@@ -1,11 +1,19 @@
 # **Histórias de Usuário**
 
+## Persona 1
+
+Douglas - Editar perfil
+
+**Como** desempregado  
+**Eu desejo** editar meu perfil de forma única  
+**Para conseguir** chamar a atenção das empresas de forma mais rápida.
+
 ## Persona 2
 
 Marcos - Procurar oportunidades
 
-Como um desenvolvedor
-Eu desejo encontrar empresas com boas oportunidades de trabalho
+Como um desenvolvedor  
+Eu desejo encontrar empresas com boas oportunidades de trabalho  
 Para conseguir de forma rápida ser colocado em uma ambiente desafiador que me deixe satisfeito
 
 Discussões primárias:
