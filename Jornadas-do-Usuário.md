@@ -1,5 +1,9 @@
 # **Jornadas do Usuário**
 
+## Persona 1
+
+![](https://i.imgur.com/BGaLj7m.png)
+
 ## Persona 2
 
 ![Marcos](https://uploaddeimagens.com.br/images/002/545/433/original/deviii-marcos.png)
