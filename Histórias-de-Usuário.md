@@ -34,5 +34,5 @@ Email ou SMS? Ou ambos (Aguardando definição do grupo)
 Francine - Entrar em contato
 
 **Como** recrutadora  
-**Eu desejo** entrar em contato com os candidatos
+**Eu desejo** entrar em contato com os candidatos  
 **Para conseguir** informações valiosas ao processo de seleção
