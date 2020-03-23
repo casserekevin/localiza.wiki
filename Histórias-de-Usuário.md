@@ -28,3 +28,11 @@ Notificar interesses também.
 
 Como seriam notificados?
 Email ou SMS? Ou ambos (Aguardando definição do grupo)
+
+## Persona 3
+
+Francine - Entrar em contato
+
+**Como** recrutadora  
+**Eu desejo** entrar em contato com os candidatos
+**Para conseguir** informações valiosas ao processo de seleção
