@@ -13,6 +13,10 @@
 
 ![Marcos](https://uploaddeimagens.com.br/images/002/545/433/original/deviii-marcos.png)
 
+## Persona 3 (Francine)
+
+![Francine](https://imgur.com/RjNp8Bp.jpg)
+
 ## Persona 4 (João Vitor)
 
 ![João Vitor](https://uploaddeimagens.com.br/images/002/547/131/original/deviii-marcos.png?1585029320)
