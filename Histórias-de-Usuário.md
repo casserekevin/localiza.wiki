@@ -12,9 +12,9 @@ Douglas - Editar perfil
 
 Marcos - Procurar oportunidades
 
-Como um desenvolvedor  
-Eu desejo encontrar empresas com boas oportunidades de trabalho  
-Para conseguir de forma rápida ser colocado em uma ambiente desafiador que me deixe satisfeito
+**Como** um desenvolvedor  
+**Eu desejo** encontrar empresas com boas oportunidades de trabalho  
+**Para conseguir** de forma rápida ser colocado em uma ambiente desafiador que me deixe satisfeito
 
 Discussões primárias:
 
