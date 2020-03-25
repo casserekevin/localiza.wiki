@@ -42,5 +42,5 @@ Francine - Entrar em contato
 João Vitor - Receber notificações
 
 **Como** coordenador de RH,
-**eu desejo** ser notificado referente ao processo de seleção,
-**para conseguir** gerenciar as atividades com agilidade.
+**Eu desejo** ser notificado referente ao processo de seleção,
+**Para conseguir** gerenciar as atividades com agilidade.
