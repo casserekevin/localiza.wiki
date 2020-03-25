@@ -35,4 +35,12 @@ Francine - Entrar em contato
 
 **Como** recrutadora  
 **Eu desejo** entrar em contato com os candidatos  
-**Para conseguir** informações valiosas ao processo de seleção
+**Para conseguir** informações valiosas ao processo de seleção.
+
+## Persona 4
+
+João Vitor - Receber notificações
+
+**Como** coordenador de RH,
+**eu desejo** ser notificado referente ao processo de seleção,
+**para conseguir** gerenciar as atividades com agilidade.
