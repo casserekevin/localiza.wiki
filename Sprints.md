@@ -33,7 +33,8 @@ Esta página servirá para agrupar todas as documentações referentes as Sprint
 
 ### **Que ações vamos realizar para melhorar?**
 
-* Começar a se organizar mais cedo
+* Começar a se organizar mais cedo  
+
 * Procurar responder mais rápido
 
 ***
