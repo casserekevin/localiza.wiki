@@ -15,9 +15,9 @@ Esta página servirá para agrupar todas as documentações referentes as Sprint
 
 ## **Objetivos:**
 
-* Identificar Personas
-* Criar Jornadas do Usuário
-* Definir Histórias de Usuário
+* Identificar Personas ![Finalizado](https://i.imgur.com/3s25IA7.png)
+* Criar Jornadas do Usuário ![Finalizado](https://i.imgur.com/3s25IA7.png)
+* Definir Histórias de Usuário ![Finalizado](https://i.imgur.com/3s25IA7.png)
 
 ## **Notas da Restrospectiva:** 
  
