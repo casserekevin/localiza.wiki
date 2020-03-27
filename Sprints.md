@@ -11,7 +11,7 @@ Esta página servirá para agrupar todas as documentações referentes as Sprint
 
 # Sprint 1 - 18/03 a 25/03
 
-**Scrum Master:** Kevin  Cassere
+**Scrum Master:** Kevin Cassere
 
 ## **Objetivos:**
 
@@ -23,13 +23,16 @@ Esta página servirá para agrupar todas as documentações referentes as Sprint
  
 ### **O que foi bem?**
 
-* <conteúdo>
+* Criação do servidor no discord para comunicação
+
+* Todas as tarefas propostas foram completadas
 
 ### **O que não foi bem?**
-
-* <conteúdo>
+ 
+* Demora para organização inicial
 
 ### **Que ações vamos realizar para melhorar?**
 
-* <conteúdo>
+* Começar a se organizar mais cedo
+
 ***
