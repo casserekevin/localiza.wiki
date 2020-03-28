@@ -27,9 +27,13 @@ Esta página servirá para agrupar todas as documentações referentes as Sprint
 
 * Todas as tarefas propostas foram completadas
 
+* Discussão e organização do funcionamento do futuro do projeto 
+
 ### **O que não foi bem?**
  
 * Demora para organização inicial
+
+* Utilização de padrões para realização de tarefas
 
 ### **Que ações vamos realizar para melhorar?**
 
