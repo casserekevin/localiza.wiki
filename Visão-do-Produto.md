@@ -2,19 +2,17 @@
 
 ## Versão Desempregado/Funcionário Insatisfeito 
 
-Para profissionais determinados
+**Para** profissionais determinados
 
-Que precisam de agilidade para encontrar novas oportunidades de trabalho
+**Cujo** precisam de agilidade para encontrar novas oportunidades de trabalho
 
-O Localiza
+**O** Localiza, **é** um site
 
-É um site
+**Que** facilita encontrar emprego, destacando as qualidades do candidato
 
-Que facilita encontrar emprego
+**Diferentemente** ao exaustivo envio de currículos
 
-De maneira alternativa ao exaustivo envio de currículos
-
-O Nosso serviço maximiza as chances de novos vínculos empregatícios
+**O nosso serviço** maximiza as chances de novos vínculos empregatícios
 
 ## Versão Empresa/Gestor/RH 
 
