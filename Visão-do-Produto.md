@@ -4,11 +4,11 @@
 
 **Para** profissionais determinados
 
-**Cujo** precisam de agilidade para encontrar novas oportunidades de trabalho
+**Cujos** precisam de agilidade para encontrar novas oportunidades de trabalho
 
 **O** Localiza, **é** um site
 
-**Que** facilita encontrar emprego, destacando as qualidades do candidato
+**Que** facilita encontrar emprego
 
 **Diferentemente** ao exaustivo envio de currículos
 
@@ -16,14 +16,14 @@
 
 ## Versão Empresa/Gestor/RH 
 
-Para empresas
+**Para** empresas
 
-que têm dificuldade em encontrar profissionais qualificados para sua necessidade,
+**Cujas** têm dificuldade em encontrar profissionais qualificados para sua necessidade,
 
-o Localiza é um site de currículos
+**O** Localiza é um site
 
-que combina o que a empresa precisa com o candidato ideal
+**Que** combina o que a empresa precisa, com o candidato ideal
 
-ao invés de realizar diversas entrevistas
+**Diferentemente** de realizar diversas entrevistas sem sucesso,
 
-nosso sistema permite a realização de rápida análise para a identificação do profissional ideal
+**O nosso serviço** permite a realização de rápida análise para a identificação do profissional ideal
