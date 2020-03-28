@@ -8,8 +8,18 @@ Esta página servirá para agrupar todas as documentações referentes as Sprint
 ![Bug](https://i.imgur.com/o6pllo8.png)`Bug`&nbsp;&nbsp;
 ***
 
+## Sprint 2 - 25/03 a 01/04
 
-# Sprint 1 - 18/03 a 25/03
+**Scrum Master:** Lucas Oliveira
+
+## **Objetivos:**
+
+* Elaborar a Visão do Produto
+* Criar o Mapa de Funcionalidades
+* Gerar um Protótipo de Baixo Nível
+***
+
+## Sprint 1 - 18/03 a 25/03
 
 **Scrum Master:** Kevin Cassere
 
