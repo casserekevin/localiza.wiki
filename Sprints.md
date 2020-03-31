@@ -19,6 +19,24 @@ Esta página servirá para agrupar todas as documentações referentes as Sprint
 * Gerar um Protótipo de Baixo Nível
 ***
 
+## **Notas da Restrospectiva:** 
+ 
+### **O que foi bem?**
+
+* Todas as tarefas propostas foram completadas
+
+* Agilidade na comunicação e divisão de tarefas (whats/trello/slack)
+
+### **O que não foi bem?**
+ 
+* Falta de comunicação via voz no Discord (reunião para discussão de ações)
+
+### **Que ações vamos realizar para melhorar?**
+
+* Processo de comunicação, que evoluiu em um aspecto, porém, em outro não foi tão efetivo quanto na primeira sprint.
+
+***
+
 ## Sprint 1 - 18/03 a 25/03
 
 **Scrum Master:** Kevin Cassere
