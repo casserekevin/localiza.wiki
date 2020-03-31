@@ -1,7 +1,15 @@
+# **Enter Page**
+
+![](https://imgur.com/kbeDJZ2.png)
+
 # **Login Page**
 
-![](https://imgur.com/mf2kyry)
+![](https://imgur.com/NjgVj5D.png)
 
-# **Login Page**
+# **Sign Up**
 
-![](https://imgur.com/mf2kyry)
+![](https://imgur.com/a/dl1pbMo.png)
+
+# **Competition Page**
+
+![](https://i.imgur.com/mf2kyry.png)
