@@ -9,7 +9,3 @@
 # **Sign Up**
 
 ![](https://imgur.com/biwOBQX.png)
-
-# **Competition Page**
-
-![](https://i.imgur.com/mf2kyry.png)
