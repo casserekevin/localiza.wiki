@@ -8,7 +8,7 @@
 
 # **Sign Up**
 
-![](https://imgur.com/a/dl1pbMo.png)
+![](https://imgur.com/biwOBQX.png)
 
 # **Competition Page**
 
