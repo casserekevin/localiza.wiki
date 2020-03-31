@@ -9,3 +9,7 @@
 # **Sign Up**
 
 ![](https://imgur.com/biwOBQX.png)
+
+# **Profile Page**
+
+![](https://i.imgur.com/IxNJ7h9.png)
