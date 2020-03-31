@@ -17,7 +17,6 @@ Esta página servirá para agrupar todas as documentações referentes as Sprint
 * Elaborar a Visão do Produto ![Finalizado](https://i.imgur.com/3s25IA7.png)
 * Criar o Mapa de Funcionalidades ![Finalizado](https://i.imgur.com/3s25IA7.png)
 * Gerar um Protótipo de Baixo Nível ![Finalizado](https://i.imgur.com/3s25IA7.png)
-***
 
 ## **Notas da Restrospectiva:** 
  
