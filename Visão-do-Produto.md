@@ -6,7 +6,7 @@
 
 **Cujos** precisam de agilidade para encontrar novas oportunidades de trabalho
 
-**O** Localiza, **é** um site
+**O** Localiza, **é** um sistema web
 
 **Que** facilita encontrar emprego
 
@@ -20,7 +20,7 @@
 
 **Cujas** têm dificuldade em encontrar profissionais qualificados para sua necessidade,
 
-**O** Localiza é um site
+**O** Localiza **é** um sistema web
 
 **Que** combina o que a empresa precisa, com o candidato ideal
 
