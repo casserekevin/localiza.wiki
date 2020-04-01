@@ -28,9 +28,13 @@ Esta página servirá para agrupar todas as documentações referentes as Sprint
 
 * Boa organização do time e uso de boas ferramentas para apoio nas tarefas.
 
+* Tarefas realizadas de maneira padronizada.
+
 ### **O que não foi bem?**
  
 * Falta de comunicação via voz no Discord (reunião para discussão de ações).
+
+* Sobrecarga de alguns membros da equipe.
 
 ### **Que ações vamos realizar para melhorar?**
 
