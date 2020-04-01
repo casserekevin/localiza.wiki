@@ -22,13 +22,15 @@ Esta página servirá para agrupar todas as documentações referentes as Sprint
  
 ### **O que foi bem?**
 
-* Todas as tarefas propostas foram completadas
+* Todas as tarefas propostas foram completadas.
 
-* Agilidade na comunicação e divisão de tarefas (whats/trello/slack)
+* Agilidade na comunicação e divisão de tarefas (whats/trello/slack).
+
+* Boa organização do time e uso de boas ferramentas para apoio nas tarefas.
 
 ### **O que não foi bem?**
  
-* Falta de comunicação via voz no Discord (reunião para discussão de ações)
+* Falta de comunicação via voz no Discord (reunião para discussão de ações).
 
 ### **Que ações vamos realizar para melhorar?**
 
@@ -50,22 +52,22 @@ Esta página servirá para agrupar todas as documentações referentes as Sprint
  
 ### **O que foi bem?**
 
-* Criação do servidor no discord para comunicação
+* Criação do servidor no discord para comunicação.
 
-* Todas as tarefas propostas foram completadas
+* Todas as tarefas propostas foram completadas.
 
-* Discussão e organização do funcionamento do futuro do projeto 
+* Discussão e organização do funcionamento do futuro do projeto.
 
 ### **O que não foi bem?**
  
-* Demora para organização inicial
+* Demora para organização inicial.
 
-* Utilização de padrões para realização de tarefas
+* Utilização de padrões para realização de tarefas.
 
 ### **Que ações vamos realizar para melhorar?**
 
-* Começar a se organizar mais cedo  
+* Começar a se organizar mais cedo.
 
-* Procurar responder mais rápido
+* Procurar responder mais rápido.
 
 ***
