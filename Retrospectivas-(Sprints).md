@@ -8,6 +8,41 @@ Esta página servirá para agrupar todas as documentações referentes as Sprint
 ![Bug](https://i.imgur.com/o6pllo8.png)`Bug`&nbsp;&nbsp;
 ***
 
+## Sprint 3 - 01/04 a 09/04
+
+**Scrum Master:** Fernando Pascoal
+
+## **Objetivos:**
+
+* Elaborar o Sequenciamento das Funcionalidades ![Finalizado](https://i.imgur.com/3s25IA7.png)
+* Gerar o Canvas MVP ![Finalizado](https://i.imgur.com/3s25IA7.png)
+* Criar o Documento de Arquitetura do sistema (DAS) ![Finalizado](https://i.imgur.com/3s25IA7.png)
+* Gerar Product Backlog ![Finalizado](https://i.imgur.com/3s25IA7.png)
+
+## **Notas da Restrospectiva:** 
+ 
+### **O que foi bem?**
+
+* Todas as tarefas propostas foram completadas.
+
+* Agilidade na comunicação e divisão de tarefas (whats/trello/slack).
+
+* Time se reuniu logo no início da sprint para organização.
+
+* Ocorreram duas reuniões por voz, o que possibilitou colaboração de todos e um trabalho mais produtivo.
+
+### **O que não foi bem?**
+ 
+* Nesta sprint tudo saiu bem e conforme planejado.
+
+### **Que ações vamos realizar para melhorar?**
+
+* Manter o padrão de organização e execução desta sprint.
+
+***
+
+***
+
 ## Sprint 2 - 25/03 a 01/04
 
 **Scrum Master:** Lucas Oliveira
