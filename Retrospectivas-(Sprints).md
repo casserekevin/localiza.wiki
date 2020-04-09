@@ -41,8 +41,6 @@ Esta página servirá para agrupar todas as documentações referentes as Sprint
 
 ***
 
-***
-
 ## Sprint 2 - 25/03 a 01/04
 
 **Scrum Master:** Lucas Oliveira
