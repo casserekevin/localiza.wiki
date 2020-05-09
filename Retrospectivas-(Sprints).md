@@ -8,6 +8,34 @@ Esta página servirá para agrupar todas as documentações referentes as Sprint
 ![Bug](https://i.imgur.com/o6pllo8.png)`Bug`&nbsp;&nbsp;
 ***
 
+## Sprint 4 - 15/04 a 30/04
+
+**Scrum Master:** Lucas Ceschini
+
+## **Objetivos:**
+
+* Iniciar o desenvolvimento do MVP ![Finalizado](https://i.imgur.com/3s25IA7.png)
+* Propor ao PO os artefatos que serão entregues na sprint ![Finalizado](https://i.imgur.com/3s25IA7.png)
+* Desenvolver um Pitch para integralizar o grau A ![Finalizado](https://i.imgur.com/3s25IA7.png)
+
+## **Notas da Retrospectiva:**
+
+### **O que foi bem?**
+
+* Todas tarefas foram entregues dentro do prazo
+
+* Desenvolvimento colaborativo
+
+* Comunicação Eficaz
+
+### **O que não foi bem?**
+
+* Dificuldade de manter o foco devido semana de provas
+
+### **Que ações vamos realizar para melhorar?**
+
+* Manter o padrão de organização e execução das sprints passadas
+
 ## Sprint 3 - 01/04 a 09/04
 
 **Scrum Master:** Fernando Pascoal
@@ -19,7 +47,7 @@ Esta página servirá para agrupar todas as documentações referentes as Sprint
 * Criar o Documento de Arquitetura do sistema (DAS) ![Finalizado](https://i.imgur.com/3s25IA7.png)
 * Gerar Product Backlog ![Finalizado](https://i.imgur.com/3s25IA7.png)
 
-## **Notas da Restrospectiva:** 
+## **Notas da Retrospectiva:** 
  
 ### **O que foi bem?**
 
@@ -51,7 +79,7 @@ Esta página servirá para agrupar todas as documentações referentes as Sprint
 * Criar o Mapa de Funcionalidades ![Finalizado](https://i.imgur.com/3s25IA7.png)
 * Gerar um Protótipo de Baixo Nível ![Finalizado](https://i.imgur.com/3s25IA7.png)
 
-## **Notas da Restrospectiva:** 
+## **Notas da Retrospectiva:** 
  
 ### **O que foi bem?**
 
@@ -85,7 +113,7 @@ Esta página servirá para agrupar todas as documentações referentes as Sprint
 * Criar Jornadas do Usuário ![Finalizado](https://i.imgur.com/3s25IA7.png)
 * Definir Histórias de Usuário ![Finalizado](https://i.imgur.com/3s25IA7.png)
 
-## **Notas da Restrospectiva:** 
+## **Notas da Retrospectiva:** 
  
 ### **O que foi bem?**
 
