@@ -8,7 +8,38 @@ Esta página servirá para agrupar todas as documentações referentes as Sprint
 ![Bug](https://i.imgur.com/o6pllo8.png)`Bug`&nbsp;&nbsp;
 ***
 
-## Sprint 4 - 15/04 a 30/04
+## Sprint 5 - 06/05 a 20/05
+
+**Scrum Master:** Kevin Cassere
+
+## **Objetivos:**
+
+* Integração Login (Front-End com Back-End) ![Finalizado](https://i.imgur.com/3s25IA7.png)
+* Back-End API de Perfis ![Finalizado](https://i.imgur.com/3s25IA7.png)
+* Front-End tela de busca ![Finalizado](https://i.imgur.com/3s25IA7.png)
+* Documentação das rotas de APIs ![Finalizado](https://i.imgur.com/3s25IA7.png)
+
+## **Notas da Retrospectiva:**
+
+### **O que foi bem?**
+
+* Todas tarefas foram entregues dentro do prazo.
+
+* Desenvolvimento colaborativo.
+
+* Comunicação Eficaz.
+
+* Elaboração de importantes documentações para o projeto.
+
+### **O que não foi bem?**
+
+* Reunião de Retrospectiva realizada atrasada.
+
+### **Que ações vamos realizar para melhorar?**
+
+* Melhorar a comunicação nos fechamentos de sprints, mesmo já tendo todos objetivos prontos.
+
+## Sprint 4 - 15/04 a 01/05
 
 **Scrum Master:** Lucas Ceschini
 
@@ -30,11 +61,11 @@ Esta página servirá para agrupar todas as documentações referentes as Sprint
 
 ### **O que não foi bem?**
 
-* Dificuldade de manter o foco devido semana de provas
+* Dificuldade de manter o foco devido semana de provas.
 
 ### **Que ações vamos realizar para melhorar?**
 
-* Manter o padrão de organização e execução das sprints passadas
+* Manter o padrão de organização e execução das sprints passadas.
 
 ## Sprint 3 - 01/04 a 09/04
 
