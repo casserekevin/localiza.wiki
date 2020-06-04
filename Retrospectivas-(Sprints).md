@@ -8,6 +8,41 @@ Esta página servirá para agrupar todas as documentações referentes as Sprint
 ![Bug](https://i.imgur.com/o6pllo8.png)`Bug`&nbsp;&nbsp;
 ***
 
+## Sprint 6 - 20/05 a 03/06
+
+**Scrum Master:** Lucas Oliveira
+
+## **Objetivos:**
+
+* Disponibilizar chave/valor para atributos e habilidades presentes no sistema ![Finalizado](https://i.imgur.com/3s25IA7.png)
+* Finalizar API de usuários conforme modelo ![Finalizado](https://i.imgur.com/3s25IA7.png)
+* Permitir edição de usuário ![Finalizado](https://i.imgur.com/3s25IA7.png)
+* Permitir edição de oportunidade ![Finalizado](https://i.imgur.com/3s25IA7.png)
+* Upload de Arquivos (Front e Back) ![Não finalizado](https://i.imgur.com/w17gvq5.png)
+* Estruturar Back-End com diferentes perfis ![Não finalizado](https://i.imgur.com/w17gvq5.png)
+* Adaptar criação de perfil profissional/empresarial (Front) ![Não finalizado](https://i.imgur.com/w17gvq5.png)
+* Fluxo de APIs e Front funcionando conforme modelo estipulado ![Não finalizado](https://i.imgur.com/w17gvq5.png)
+
+## **Notas da Retrospectiva:**
+
+### **O que foi bem?**
+
+* Desenvolvimento colaborativo.
+
+* Comunicação Eficaz.
+
+* Identificação de novas tarefas e necessidades durante desenvolvimento da sprint.
+
+### **O que não foi bem?**
+
+* Não finalização de algumas tarefas.
+
+* Excesso de prioridades, board cheio.
+
+### **Que ações vamos realizar para melhorar?**
+
+* Priorizar pela conclusão de artefatos pendentes e evitar acúmulo de tarefas.
+
 ## Sprint 5 - 06/05 a 20/05
 
 **Scrum Master:** Kevin Cassere
