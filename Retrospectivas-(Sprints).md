@@ -17,8 +17,8 @@ Esta página servirá para agrupar todas as documentações referentes as Sprint
 * Estruturar back end com perfil empresarial e profissional ![Finalizado](https://i.imgur.com/3s25IA7.png)
 * Criação da instância MongoDB ![Finalizado](https://i.imgur.com/3s25IA7.png)
 * Upload de Arquivos (Front) ![Finalizado](https://i.imgur.com/3s25IA7.png)
-* Upload de Arquivos (Backend) ![Finalizado](https://i.imgur.com/3s25IA7.png)
 * Adaptar criação de perfil profissional/empresarial (Front) ![Finalizado](https://i.imgur.com/3s25IA7.png)
+* Upload de Arquivos (Backend) ![Não finalizado](https://i.imgur.com/w17gvq5.png)
 * Fluxo de APIs e Front funcionando conforme modelo estipulado ![Não finalizado](https://i.imgur.com/w17gvq5.png)
 * Vídeo de Apresentação Final (Pitch) ![Finalizado](https://i.imgur.com/3s25IA7.png)
 
