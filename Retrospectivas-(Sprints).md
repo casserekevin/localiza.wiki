@@ -8,9 +8,9 @@ Esta página servirá para agrupar todas as documentações referentes as Sprint
 ![Bug](https://i.imgur.com/o6pllo8.png)`Bug`&nbsp;&nbsp;
 ***
 
-## Sprint 7 - 20/05 a 03/06
+## Sprint 7 - 03/06 a 24/06
 
-**Scrum Master:** Lucas Oliveira
+**Scrum Master:** Fernando Pascoal
 
 ## **Objetivos:**
 
