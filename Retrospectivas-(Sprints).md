@@ -8,6 +8,44 @@ Esta página servirá para agrupar todas as documentações referentes as Sprint
 ![Bug](https://i.imgur.com/o6pllo8.png)`Bug`&nbsp;&nbsp;
 ***
 
+## Sprint 7 - 20/05 a 03/06
+
+**Scrum Master:** Lucas Oliveira
+
+## **Objetivos:**
+
+* Estruturar back end com perfil empresarial e profissional ![Finalizado](https://i.imgur.com/3s25IA7.png)
+* Criação da instância MongoDB ![Finalizado](https://i.imgur.com/3s25IA7.png)
+* Upload de Arquivos (Front) ![Finalizado](https://i.imgur.com/3s25IA7.png)
+* Upload de Arquivos (Backend) ![Finalizado](https://i.imgur.com/3s25IA7.png)
+* Adaptar criação de perfil profissional/empresarial (Front) ![Finalizado](https://i.imgur.com/3s25IA7.png)
+* Fluxo de APIs e Front funcionando conforme modelo estipulado ![Não finalizado](https://i.imgur.com/w17gvq5.png)
+* Vídeo de Apresentação Final (Pitch) ![Finalizado](https://i.imgur.com/3s25IA7.png)
+
+## **Notas da Retrospectiva:**
+
+### **O que foi bem?**
+
+* Desenvolvimento colaborativo.
+
+* Tarefas pendentes para o MVP finalizadas.
+
+* MPV finalizado.
+
+* Vídeo do Pitch com todos participantes.
+
+### **O que não foi bem?**
+
+* Não finalização de algumas tarefas não prioritárias.
+
+* Integração entre back e front não funcional em algumas funcionalidades.
+
+* Pouco tempo disponível para alguns integrantes, devido tarefas extra projeto.
+
+### **Que ações vamos realizar para melhorar?**
+
+* Melhor organização do tempo disponível.
+
 ## Sprint 6 - 20/05 a 03/06
 
 **Scrum Master:** Lucas Oliveira
